@@ -1,0 +1,6 @@
+*.hi
+*.o
+/AdventOfCode1a
+/AdventOfCode1b
+/AdventOfCode2a
+/AdventOfCode2b
