@@ -8,6 +8,8 @@ My Advent of Code solutions written in Haskell.
 - `AdventOfCode1b.hs` — Day 1, Part 2
 - `AdventOfCode2a.hs` — Day 2, Part 1
 - `AdventOfCode2b.hs` — Day 2, Part 2
+- `AdventOfCode3a.hs` — Day 3, Part 1
+- `AdventOfCode3b.hs` — Day 3, Part 2
 
 Run an individual solution with `runghc`, for example:
 
